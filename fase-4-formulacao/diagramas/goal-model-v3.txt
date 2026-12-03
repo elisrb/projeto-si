@@ -3,102 +3,112 @@
   "orphans": [
     {
       "id": "c9f43bdd-bc65-4cea-83cc-31ac127262a1",
-      "text": "Achieve[Monitoramento dos Cultivos Realizado]",
+      "text": "G1: Achieve[Monitoramento dos Cultivos Realizado]",
       "type": "kaos.BehavioralGoal",
       "x": 1150,
       "y": 90,
       "customProperties": {
-        "FormalSpec": ""
+        "Type": "Achieve",
+        "Description": " GIVEN há uma área de cultivo a monitorar. WHEN o Controlador da Missão solicita o monitoramento dessa área. THEN eventually as coletas obrigatórias previstas no plano foram realizadas e o Sistema de Gestão Agrícola pode consultar os dados obtidos, identificar os alvos de origem e verificar a qualidade de cada coleta."
       }
     },
     {
       "id": "0333b72b-fc70-45c4-8a40-0aa880b328c4",
-      "text": "Achieve[Missão Preparada]",
+      "text": "G2: Achieve[Missão Preparada]",
       "type": "kaos.BehavioralGoal",
       "x": 337.5141993032331,
       "y": 343.97533645865,
       "customProperties": {
-        "FormalSpec": ""
+        "FormalSpec": "",
+        "Description": "GIVEN a área de cultivo a monitorar foi identificada. WHEN o Controlador da Missão inicia a preparação da missão. THEN eventually o plano da missão está definido, o Robô tem acesso às informações topológicas da área e a carga da bateria é suficiente para iniciar a execução do plano."
       }
     },
     {
       "id": "e8a4f0a8-695b-4464-b2d2-1b9e4ffd377d",
-      "text": "Achieve[Dados do Monitoramento Disponibilizados]",
+      "text": "G3: Achieve[Dados do Monitoramento Disponibilizados]",
       "type": "kaos.BehavioralGoal",
       "x": 1153.6930341147186,
       "y": 348.33033567189835,
       "customProperties": {
-        "FormalSpec": ""
+        "FormalSpec": "",
+        "Description": "GIVEN a missão está preparada e o plano especifica as coletas previstas para cada alvo. WHEN o Robô inicia a execução do plano. THEN eventually os dados das coletas obrigatórias e das coletas opcionais realizadas estão disponíveis ao Sistema de Gestão Agrícola, com a identificação do alvo e da coleta de origem e o resultado da avaliação de qualidade."
       }
     },
     {
       "id": "3a289324-ef11-492f-82e1-d7dda1820e81",
-      "text": "Achieve[Plano da Missão Definido]",
+      "text": "D1: Achieve[Plano da Missão Definido]",
       "type": "kaos.BehavioralGoal",
       "x": -230.33993844314932,
       "y": 636.0722120005947,
       "customProperties": {
-        "FormalSpec": ""
+        "FormalSpec": "",
+        "Description": "GIVEN a configuração contém pelo menos um alvo, distingue os alvos obrigatórios dos opcionais e especifica a ordem de visita dos obrigatórios e as coletas previstas para cada alvo. WHEN o Controlador da Missão confirma essa configuração. THEN a configuração confirmada passa a constituir o plano da missão."
       }
     },
     {
       "id": "e7f7f131-4be1-4f1d-a8ec-e843515cdbf5",
-      "text": "Achieve[Informações Topológicas Disponíveis]",
+      "text": "D2: Achieve[Informações Topológicas Disponíveis]",
       "type": "kaos.BehavioralGoal",
       "x": 79.66006155685068,
       "y": 636.0722120005947,
       "customProperties": {
-        "FormalSpec": ""
+        "FormalSpec": "",
+        "Description": "GIVEN o Drone dispõe das informações topológicas da área definida para a missão. WHEN o Drone inicia a transmissão dessas informações ao Robô. THEN eventually o Robô tem acesso às informações topológicas necessárias para navegar entre os alvos do plano."
       }
     },
     {
       "id": "62bb6d23-f1e7-40d6-96ed-d93d34d37da7",
-      "text": "Achieve[Bateria Suficiente para Início da MIssão]",
+      "text": "R1: Achieve[Bateria Suficiente para Início da Missão]",
       "type": "kaos.BehavioralGoal",
       "x": 457.5641944576663,
       "y": 633.4893632783333,
       "customProperties": {
-        "FormalSpec": ""
+        "FormalSpec": "",
+        "Description": "GIVEN o plano da missão está definido e o Controlador da Missão solicitou o início da execução. WHEN o Robô conclui a verificação da carga da bateria. THEN a condição de bateria para iniciar a missão é considerada atendida se, e somente se, a carga verificada for suficiente para o plano definido."
       }
     },
     {
       "id": "86aa4b74-ec5b-4626-9117-94990bd9809b",
-      "text": "Achieve[Dados Vinculados aos Alvos e às Coletas]",
+      "text": "R3: Achieve[Dados Vinculados aos Alvos e às Coletas]",
       "type": "kaos.BehavioralGoal",
       "x": 1258.0392365752857,
       "y": 630.1408454952312,
       "customProperties": {
-        "FormalSpec": ""
+        "FormalSpec": "",
+        "Description": "GIVEN o Robô realiza uma coleta em um alvo identificado no plano. WHEN o Robô registra um dado obtido por um sensor. THEN o dado registrado está vinculado ao alvo visitado e à coleta que o produziu."
       }
     },
     {
       "id": "fefda16c-57df-4e9d-9ce3-7cbcd3d02708",
-      "text": "Achieve[Dados Disponibilizados ao Sistema de Gestão Agrícola]",
+      "text": "R5: Achieve[Dados Disponibilizados ao Sistema de Gestão Agrícola]",
       "type": "kaos.BehavioralGoal",
-      "x": 2037.5330460845435,
-      "y": 630.1119521066241,
+      "x": 2317.2536500810047,
+      "y": 637.738323377279,
       "customProperties": {
-        "FormalSpec": ""
+        "FormalSpec": "",
+        "Description": "GIVEN os dados de uma coleta estão vinculados ao alvo e à coleta de origem. WHEN o Robô registra o resultado da avaliação de qualidade dessa coleta. THEN eventually o Sistema de Gestão Agrícola pode consultar os dados disponibilizados pelo Robô, identificar o alvo e a coleta de origem e verificar o resultado da avaliação."
       }
     },
     {
       "id": "7a951415-e86e-47b9-aa63-b6d34bac506b",
-      "text": "Achieve[Qualidade das Coletas Avaliada e Registrada]",
+      "text": "G4: Achieve[Qualidade das Coletas Avaliada e Registrada]",
       "type": "kaos.BehavioralGoal",
-      "x": 1646.463893415446,
-      "y": 631.2524988739264,
+      "x": 1751.8081567289412,
+      "y": 629.2834472232068,
       "customProperties": {
-        "FormalSpec": ""
+        "FormalSpec": "",
+        "Description": "GIVEN o plano da missão especifica as coletas previstas. WHEN o Robô conclui uma dessas coletas. THEN eventually a coleta tem sua qualidade avaliada segundo os critérios definidos para ela, e o resultado está vinculado ao registro da coleta."
       }
     },
     {
       "id": "61e670b9-9874-4ac7-85bc-db943aa2fb1e",
-      "text": "Maintain[Bateria Monitorada Durante a Missão]",
+      "text": "R6: Maintain[Bateria Monitorada Durante a Missão]",
       "type": "kaos.BehavioralGoal",
       "x": 1792.62223602795,
       "y": 348.3731694790333,
       "customProperties": {
-        "FormalSpec": ""
+        "FormalSpec": "",
+        "Description": "WHILE a missão estiver em execução, inclusive durante os deslocamentos e as coletas. MAINTAIN a leitura do nível de carga da bateria atualizada e disponível ao Robô."
       }
     },
     {
@@ -119,12 +129,13 @@
     },
     {
       "id": "e454dd00-c569-4465-b5a1-6d067442011a",
-      "text": "Achieve[Dados do Monitoramento Coletados]",
+      "text": "R2: Achieve[Dados do Monitoramento Coletados]",
       "type": "kaos.BehavioralGoal",
       "x": 919.8098331732897,
       "y": 631.7737708533388,
       "customProperties": {
-        "FormalSpec": ""
+        "FormalSpec": "",
+        "Description": "GIVEN a missão está em execução e o plano especifica os dados a obter em determinado alvo. WHEN o Robô chega a esse alvo. THEN eventually o Robô obtém os dados multimodais previstos no plano para esse alvo."
       }
     },
     {
@@ -163,24 +174,24 @@
       "id": "4a0650a9-562f-4b7a-bd0d-c17404308354",
       "text": "Robô",
       "type": "kaos.Agent",
-      "x": 2210.717647880262,
-      "y": 781.4554375395393,
+      "x": 2496.9336999513353,
+      "y": 787.7827191952717,
       "customProperties": {}
     },
     {
       "id": "bc67e9b8-94cc-402a-9afa-faef71f69acd",
       "text": "Controlador da Missão",
       "type": "kaos.Agent",
-      "x": 1640.8867803121157,
-      "y": 784.877925558815,
+      "x": 1630.0569962331583,
+      "y": 1023.133175295879,
       "customProperties": {}
     },
     {
       "id": "6442ade8-43ee-400b-93fa-49c031efd710",
       "text": "Robô",
       "type": "kaos.Agent",
-      "x": 1880.5456154185863,
-      "y": 782.7926635036301,
+      "x": 2076.4662546651807,
+      "y": 1026.955068192853,
       "customProperties": {}
     },
     {
@@ -243,41 +254,63 @@
       "id": "b3a6e7de-e737-4e0b-80e8-7dac2c10bb8e",
       "text": "Configuração dos \nCritérios de Qualidade",
       "type": "kaos.Agent",
-      "x": 1463.8359546902004,
-      "y": 1000.1306879782882,
+      "x": 1589.855260336251,
+      "y": 1238.3859377153522,
       "customProperties": {}
     },
     {
       "id": "00a7c3cb-ab60-488e-95e1-9df9e4aee586",
       "text": "Avaliação de Qualidade da Coleta",
       "type": "kaos.Agent",
-      "x": 1672.234810228173,
-      "y": 996.0315635784401,
+      "x": 1868.1554494747672,
+      "y": 1240.193968267663,
       "customProperties": {}
     },
     {
       "id": "9024f714-727f-4dab-bdf6-836fd5c98077",
       "text": "Configuração dos Sensores",
       "type": "kaos.Agent",
-      "x": 1875.7825772211304,
-      "y": 999.4900040824984,
+      "x": 2071.703216467725,
+      "y": 1243.6524087717212,
       "customProperties": {}
     },
     {
       "id": "8184b627-a5ee-48f8-bbd6-df1c6b808c9b",
       "text": "Registro de Qualidade\n da Coleta",
       "type": "kaos.Agent",
-      "x": 2035.0215974950859,
-      "y": 988.7809715610472,
+      "x": 2230.94223674168,
+      "y": 1232.94337625027,
       "customProperties": {}
     },
     {
       "id": "3eea6773-2a73-4e2a-a724-c5a5f513597b",
       "text": "Consulta aos Dados\n das Coletas",
       "type": "kaos.Agent",
-      "x": 2216.6357241378996,
-      "y": 988.3687255764494,
+      "x": 2484.664521600059,
+      "y": 989.4996487724922,
       "customProperties": {}
+    },
+    {
+      "id": "33767090-0ecf-4bd9-b022-b0df22d57ff1",
+      "text": "D3: Achieve[Critérios de Qualidade das Coletas Definidos]",
+      "type": "kaos.BehavioralGoal",
+      "x": 1479.5745343418935,
+      "y": 883.8143099043172,
+      "customProperties": {
+        "FormalSpec": "",
+        "Description": "GIVEN as coletas previstas para cada alvo já foram configuradas. WHEN o Controlador da Missão confirma os critérios de qualidade. THEN o plano da missão identifica quais critérios o Robô deve aplicar a cada coleta."
+      }
+    },
+    {
+      "id": "4d448877-5609-4df8-92d0-7950d6585544",
+      "text": "R4: Achieve[Resultado da Avaliação de Qualidade Registrado por Coleta]",
+      "type": "kaos.BehavioralGoal",
+      "x": 1904.309483492805,
+      "y": 881.9845258253598,
+      "customProperties": {
+        "FormalSpec": "",
+        "Description": "GIVEN o Robô tem acesso aos critérios de qualidade definidos para a coleta. WHEN o Robô conclui a coleta em um alvo. THEN eventually o Robô avalia a coleta segundo esses critérios e registra o resultado vinculado à coleta correspondente."
+      }
     }
   ],
   "dependencies": [],
@@ -448,18 +481,6 @@
       "target": "fefda16c-57df-4e9d-9ce3-7cbcd3d02708"
     },
     {
-      "id": "83563a50-b53b-425e-b00a-71dbe663e240",
-      "type": "kaos.ResponsibilityAssignment",
-      "source": "bc67e9b8-94cc-402a-9afa-faef71f69acd",
-      "target": "7a951415-e86e-47b9-aa63-b6d34bac506b"
-    },
-    {
-      "id": "638f5bdc-7f4f-4418-9b02-c922b2b2d4fd",
-      "type": "kaos.ResponsibilityAssignment",
-      "source": "6442ade8-43ee-400b-93fa-49c031efd710",
-      "target": "7a951415-e86e-47b9-aa63-b6d34bac506b"
-    },
-    {
       "id": "50d4fd28-3caf-4bea-a418-328574f92936",
       "type": "kaos.ResponsibilityAssignment",
       "source": "3eea6773-2a73-4e2a-a724-c5a5f513597b",
@@ -530,6 +551,51 @@
       "type": "kaos.ResponsibilityAssignment",
       "source": "911b80ba-6423-4738-8132-bedd6dd5c1a8",
       "target": "01b296cb-af78-459e-92e5-b487c16d63bc"
+    },
+    {
+      "hub": {
+        "id": "57ef690f-a27f-4b5e-aa83-0eda5d2d902e",
+        "type": "kaos.RefinementLinkHub",
+        "x": 1951.8523319589863,
+        "y": 766.3762494369631,
+        "customProperties": {
+          "SysRef": "",
+          "Status": "",
+          "Tactic": ""
+        }
+      },
+      "starts": [
+        {
+          "id": "708a8362-dee0-4530-bbb4-4bf3c5d04e4e",
+          "type": "kaos.RefinementLinkStart",
+          "source": "33767090-0ecf-4bd9-b022-b0df22d57ff1",
+          "target": "57ef690f-a27f-4b5e-aa83-0eda5d2d902e"
+        },
+        {
+          "id": "97c6841a-52b0-4279-afd1-e07a70c9dbfa",
+          "type": "kaos.RefinementLinkStart",
+          "source": "4d448877-5609-4df8-92d0-7950d6585544",
+          "target": "57ef690f-a27f-4b5e-aa83-0eda5d2d902e"
+        }
+      ],
+      "end": {
+        "id": "cf8aae2d-a8ae-4b76-b914-f94d2d56cee9",
+        "type": "kaos.RefinementLinkEnd",
+        "source": "57ef690f-a27f-4b5e-aa83-0eda5d2d902e",
+        "target": "7a951415-e86e-47b9-aa63-b6d34bac506b"
+      }
+    },
+    {
+      "id": "79f4195d-060d-4daa-baa7-c1174618aa59",
+      "type": "kaos.ResponsibilityAssignment",
+      "source": "6442ade8-43ee-400b-93fa-49c031efd710",
+      "target": "4d448877-5609-4df8-92d0-7950d6585544"
+    },
+    {
+      "id": "98e22a79-ba6d-443f-842d-c57f7faff374",
+      "type": "kaos.ResponsibilityAssignment",
+      "source": "bc67e9b8-94cc-402a-9afa-faef71f69acd",
+      "target": "33767090-0ecf-4bd9-b022-b0df22d57ff1"
     }
   ],
   "display": {
@@ -644,6 +710,14 @@
     "3eea6773-2a73-4e2a-a724-c5a5f513597b": {
       "width": 175,
       "height": 78
+    },
+    "33767090-0ecf-4bd9-b022-b0df22d57ff1": {
+      "width": 423,
+      "height": 58
+    },
+    "4d448877-5609-4df8-92d0-7950d6585544": {
+      "width": 529,
+      "height": 56
     }
   },
   "tool": "dsm3-goals",
